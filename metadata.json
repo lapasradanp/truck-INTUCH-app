@@ -1,0 +1,6 @@
+{
+  "name": "ระบบติดตามคนขับและค่าใช้จ่ายรถ 10 ล้อ",
+  "description": "ระบบติดตามสถานะพิกัด GPS คนขับรถ 10 ล้อ พร้อมระบบขอเบิกเงินล่วงหน้าและแจ้งค่าใช้จ่ายสำหรับ Driver และ Admin",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
